@@ -35,9 +35,9 @@
     "telegram-hooks"
   ],
   "scripts": {
-    "build": "mise run build",
+    "build": "bash .mise/tasks/build",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "svelte-check --tsconfig ./tsconfig.json",
     "lint": "eslint src test",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\""
   },
@@ -58,6 +58,8 @@
     "typescript-eslint": "^8.47.0",
     "vitest": "^3.2.0",
     "jsdom": "^25.0.1",
-    "svelte": "^5.0.0"
+    "svelte": "^5.0.0",
+    "svelte-check": "^4.1.4",
+    "@sveltejs/vite-plugin-svelte": "^5.0.0"
   }
 }
