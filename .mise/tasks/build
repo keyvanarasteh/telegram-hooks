@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+#MISE description="Build/check Svelte 5 runes package"
+echo "telegram-hooks exports raw Svelte 5 runes sources (./src/index.ts)"
