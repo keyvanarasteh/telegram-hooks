@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/cover.png" alt="@tgstack/telegram-hooks" width="100%" />
 </p>
-<!-- COVER_IMAGE_PROMPT: Minimalist modern dark tech banner (16:9, 1600x900) for @tgstack/telegram-hooks: glowing Svelte orange-coral and Telegram sky-blue interlocking rune rings connected to mobile UI controls on a deep charcoal #0B0F17 background, crisp modern vector aesthetic -->
+<!-- COVER_IMAGE_PROMPT: Apple-style minimalist product hero cover (16:9, 1600x900) on a clean #F5F5F7 off-white background: centered bold tight-tracked SF Pro sans-serif title "@tgstack/telegram-hooks" in #1D1D1F with subtle #86868B subtitle "Svelte 5 runes for Telegram Mini Apps", and below it a minimalist vector pair of interlocking reactive rings in #0071E3 Apple blue and #D2D2D7 hairlines, generous whitespace -->
 
 # @tgstack/telegram-hooks
 
